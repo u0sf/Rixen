@@ -1,0 +1,11 @@
+# Arduino Libraries Required for Rixen Project
+
+# LED Matrix Control
+MD_MAX72XX>=3.4.0
+
+# Alternative LED Matrix Library (optional)
+LedControl>=1.0.0
+
+# Built-in Arduino Libraries (no installation needed)
+SPI
+Wire 
