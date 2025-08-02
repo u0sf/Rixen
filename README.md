@@ -1,4 +1,4 @@
-# Rixen - Interactive LED Matrix Face
+# Rixen - Still Being Built
 
 An interactive LED matrix face project that responds to proximity and touch interactions. The face displays different expressions based on sensor inputs, creating an engaging interactive experience.
 
